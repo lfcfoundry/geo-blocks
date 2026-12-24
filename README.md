@@ -17,6 +17,6 @@ A map fetches only what is on screen: a view of a city 12 km across takes 0.6 to
 - The Census blurs the numbers of single blocks a little to protect people. Add blocks up before drawing conclusions.
 - The file layout is still a trial and can change.
 
-## Source
+## Source and terms
 
 US Census Bureau: 2020 Census redistricting data (PL 94-171), TIGER/Line outlines, and the 2020 urban and rural blocks. Public domain. The Census Bureau does not endorse this work.
