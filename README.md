@@ -5,7 +5,7 @@ Every census block of the United States: all 50 states, Washington DC, Puerto Ri
 ## What is here
 
 - One LFCP-geo map file per state or territory, named by its Census state code (`24.lfcg` is Maryland).
-- `us-blocks.json`, the list of all 56 files: name, size, number of blocks, people, the area each covers, whether it is a territory, and its address when it lies elsewhere. Texas and Pennsylvania lie in [geo-layers](https://github.com/lfcfoundry/geo-layers), because one site holds at most 1 GB.
+- `us-blocks.json`, the list of all 56 files: name, size, number of blocks, people, the area each covers, whether it is a territory, and where the index of each file lies, so a map opens it with one request.
 
 Each file holds the block outlines, lines of counties, ZIP code areas and block groups, and these numbers per block: PEOPLE, ADULTS, WHITE, BLACK, ASIAN, HISPANIC, OTHER, HOMES, OCCUPIED, VACANT, LAND and WATER (square meters), URBAN (1 or 0), NAME, ZIP.
 
